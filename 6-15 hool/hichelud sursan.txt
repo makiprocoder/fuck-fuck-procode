@@ -1,0 +1,5 @@
+Html - tags- p, Html, a, h1, h2 bahan ym sursan daaaaass 
+6-16------------ -- ul(tsegen jagsaalt) ol(dugaarlan jagsaalt),li ashiglaj jagsaalt hiisen ,,,, strong/b/bold-todosgoh, span-todorhoiloh, em/italic/i-naluu, input
+input types-email,number,text,password,checkbox ashiglaj - ehnii hicheeliin hoolnii zuilsee password sign up tai gaa havsruulj niiluulsen
+break/ br 6-17 oos devternes urgeljluulev
+el ad eas a gao ha son ela des goas

@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    width: 100vw;
+    height: 10vh;
+    background-color: salmon;
+    display: flex;
+    justify-content: space-around ;
+    align-items: center;
+
+}
+a{
+    text-decoration: none;
+    font-size: 30px;
+    color: white;
+}
+div{
+    display: flex;
+    gap: 50px;
+}
